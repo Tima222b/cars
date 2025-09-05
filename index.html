@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="./style.css">
+    <title>Машины</title>
+</head>
+<body onload="myFunc()">
+    
+<header>
+        <div class="wrapper">
+            <nav>
+                <button type="button" id="burger-menu">
+                    <img class="image-nav" src="./img/burger-menu 1.png" alt=""> <span id="menu-span">Меню</span>
+                </button>
+
+                <a class="link-nav" href="#">
+                    <img id="logo" src="./img/logotip.png" alt="">
+                </a>
+
+                <div id="information">
+                    <a class="link-nav" href="#">
+                        <img class="image-nav" src="./img/headphones-thin 1.png" alt=""> <span>Связаться с нами</span>
+                    </a>
+                    <a class="link-nav" id="loc" href="#">
+                        <img class="image-nav" src="./img/location.png" alt="">
+                    </a>
+                </div>
+            </nav>
+        </div>           
+</header>
+
+<main>
+    <section class="wrapper">
+            <div class="slideshow-container1">
+                <div class="mySlides1 fade1">
+                <div id="mySlides1-bl1">
+                    <div id="text-slide-bl1">
+                        <h3 id="slide-text1">Новый</h3><h1 id="slide-text2">PEUGEOT</h1><h1 id="slide-text3">408</h1>
+                    </div>
+                    <h3 id="text-header1">Язык привлекательности</h3>
+                    <button id="button-st1">Подробнее</button>
+                </div>             
+                <div class="numbertext1">1 / 3</div>
+                <img class="slide" src="./img/Slider 1.png" alt="" style="width:100%">
+                </div>
+                
+                <div class="mySlides1 fade1">
+                    <div id="mySlides1-bl2">
+                        <div id="text-slide-bl2">
+                            <h3 id="slide-text4">НОВЫЙ</h3><h1 id="slide-text5">PEUGEOT</h1><h1 id="slide-text6">508</h1>
+                        </div>
+                        <h3 id="text-header2">Очарование, рожденное для вождения</h3>
+                        <button id="button-st2">Подробнее</button>
+                    </div>
+                <div class="numbertext1">2 / 3</div>
+                <img class="slide" src="./img/Slider 2.png" alt="" style="width:100%">
+                </div>
+                
+                <div class="mySlides1 fade1">
+                    <div id="mySlides1-bl3">
+                        <div id="text-slide-bl3">
+                            <h1 id="slide-text7">PEUGEOT ДЛЯ<br> <span style="white-space:nowrap">ВАШЕГО БИЗНЕСА</span></h1>
+                        </div>
+                        <h3 id="text-header3">Проверенное европейское качество</h3>
+                        <button id="button-st3">Подробнее</button>
+                    </div>                
+                <div class="numbertext1">3 / 3</div>
+                <img class="slide" src="./img/Slider 3.png" alt="" style="width:100%">
+                </div>
+                
+            
+
+                
+                    <div id="prev-next">
+                        <img class="prev1" onclick="plusSlides1(-1)" src="./img/prev.png" alt="">
+                        <img class="next1" onclick="plusSlides1(1)" src="./img/next.png" alt="">
+                    </div>
+
+                    <div id="parent-dots1">
+                        <span class="dot1" onclick="currentSlide1(1)"></span> 
+                        <span class="dot1" onclick="currentSlide1(2)"></span> 
+                        <span class="dot1" onclick="currentSlide1(3)"></span> 
+                    </div>
+                
+            </div>
+            <br>
+            
+            
+    </section>
+
+    <section id="section2">
+        <div class="wrapper">
+            <div id="ekran2">
+                <p id="par-text1">
+                    Ключевые особенности
+                </p>
+                <h1 style="font-family:Arial">
+                    Что вам дает <span style="color:rgb(69, 69, 255)">Peugeot</span>
+                </h1>
+            </div>
+        </div>
+    </section>
+
+    <section id="section3">
+        <div class="wrapper">
+            <div id="ekran3">
+                <div id="vkladka1q">
+                    <div class="block-padding">
+                        <div class="buttons">
+                            <button class="buttonvkladka1" onclick="myFunction(1)">Привлекательность</button>
+                            <button class="buttonvkladka2" onclick="myFunction(2)">Эмоции</button>
+                            <button class="buttonvkladka3" onclick="myFunction(3)">Совершенство</button>
+                        </div><br><br>
+                        <h1 class="text-white text-white-header1">Привлекательность</h1><br>
+                        <button class="lang">Язык привлекательности</button><br><br>
+                        <p class="text-white">Привлекательный внешний вид, бросающийся в глаза с первого взгляда.</p><br><br>
+                        <p class="text-white">
+                            Постоянно обновляемый опыт вождения. 
+                            Год за годом модельный ряд PEUGEOT покоряет сердцо клиентов с
+                            элегантностью интерьера и красотой экстерьера.
+                        </p>
+                    </div>
+                    <div class="blocknumber">
+                        <h1 class="slide-number">01</h1>
+                    </div>
+                </div>
+
+                <div id="vkladka2q">
+                    <div class="block-padding">
+                        <div class="buttons">
+                            <button class="buttonvkladka1" onclick="myFunction(1)">Привлекательность</button>
+                            <button class="buttonvkladka2" onclick="myFunction(2)">Эмоции</button>
+                            <button class="buttonvkladka3" onclick="myFunction(3)">Совершенство</button>
+                        </div><br><br>
+                        <h1 class="text-white text-white-header1">Эмоции</h1><br>
+                        <button class="lang">Инстиктивное удовольствие от вождения</button><br><br>
+                        <p class="text-white">
+                            Сиденье водителя PEUGEOT i-Cockpit последнего поколения со 
+                            встроенным рулевым колесом отличается высококачественной эргономикой и технологиями.
+                        </p><br><br>
+                        <p class="text-white">
+                            На доске только одно слово: сосредоточьтесь на основных элементах. Приятные
+                            впечатления от вождения.
+                        </p>
+                    </div>
+                    <div class="blocknumber">
+                        <h1 class="slide-number">02</h1>
+                    </div>
+                </div>
+
+                <div id="vkladka3q">
+                    <div class="block-padding">
+                        <div class="buttons">
+                            <button class="buttonvkladka1" onclick="myFunction(1)">Привлекательность</button>
+                            <button class="buttonvkladka2" onclick="myFunction(2)">Эмоции</button>
+                            <button class="buttonvkladka3" onclick="myFunction(3)">Совершенство</button>
+                        </div><br><br>
+                        <h1 class="text-white text-white-header1">Совершенство</h1><br>
+                        <button class="lang">Безупречное качество</button><br><br>
+                        <p class="text-white">
+                            PEUGEOT имеет давние традиции в автоспорте.
+                            Непоколебимая миссия, явный источник страсти к совершенству, отраженный во всех моделях бренда.
+                        </p>
+                    </div>
+                    <div class="blocknumber">
+                        <h1 class="slide-number">03</h1>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="section4">
+        <div class="wrapper">
+            <div class="wrapper-min wrapper-flex-column">
+                <p id="dost-model">Доступные модели</p>
+                <h1 id="peugeot">Выберите свой <span style="color:rgba(0, 116, 232, 1)">Peugeot</span></h1>
+                <div id="button-cars">
+                    <button id="lich">Личные автомобили</button>
+                    <button id="komer">Легкие коммерческие автомобили</button>
+                </div>
+                <div id="model-vkladka">
+                    <button class="model-number">2008</button>
+                    <button class="model-number">408</button>
+                    <button class="model-number">508</button>
+                    <button class="model-number">3008</button>
+                    <button class="model-number">5008</button>
+                </div>
+            </div>
+
+            <div class="swiper-container1 wrapper-min">
+                
+                <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img class="splide" src="./img/Peugeot 2008 UK 2020-13.jpg" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img class="splide" src="./img/OIP (1).jpg" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img class="splide" src="./img/Peugeot 2008 UK 2020-14.jpg" alt="">
+                </div>
+                </div>
+
+                
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+
+
+            <div class="swiper-container2 wrapper-min">
+                
+                <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img class="splide" src="./img/Obsession Blue 1.png" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img class="splide" src="./img/2023-Peugeot-408-First-Edition-00001-1.jpg" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img class="splide" src="./img/Peugeot-408-2.jpg" alt="">
+                </div>
+                </div>
+
+                
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+
+
+            <div class="swiper-container3 wrapper-min">
+                
+                <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img class="splide" src="./img/peugeot508.jpg" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img class="splide" src="./img/OIP.jpg" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img class="splide" src="./img/906227.jpg" alt="">
+                </div>
+                </div>
+
+                
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+
+            <div class="swiper-container4 wrapper-min">
+                
+                <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img class="splide" src="./img/peugeot-3008-restyle-2020.jpg" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img class="splide" src="./img/Peugeot-3008-Hybrid4-plug-in-hybrid-SUV-2020-2021-09.jpg" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img class="splide" src="./img/Peugeot-3008-Brasil (13).jpg" alt="">
+                </div>
+                </div>
+
+                
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+
+
+            <div class="swiper-container5 wrapper-min">
+                
+                <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img class="splide" src="./img/R.jpg" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img class="splide" src="./img/Peugeot-5008-b.jpg" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img class="splide" src="./img/R (1).jpg" alt="">
+                </div>
+                </div>
+
+                
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+
+            <div class="wrapper-min">
+                <div id="cont">
+                    <div id="model">
+                        <p style="color:rgba(0, 116, 232, 1);">Модель</p>
+                        <h1 id="model-peugeot">Peugeot 408</h1>
+                        <p id="cena-peugeot" style="color:rgb(80, 80, 80)">от 700 000 000 сум</p>
+                    </div>
+                    <button id="podrob-model">
+                        Подробнее о модели
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="section5">
+        <div class="wrapper bgimage">
+            <p style="color:grey;text-align:center;margin:40px;position:relative;top:20px;">Для тех, кто ценит качество</p>
+            <h1 style="color:white;text-align:center;margin:20px;">Предлагаемые услуги</h1>
+            <div id="flex-container">
+                <div class="item">
+                    <img class="img-item" src="./img/test-drive (2) 1.png" alt="">
+                    <h2 class="header-item">ТЕСТ-ДРАЙВ</h2>
+                    <p class="par-item">Попробуйте почувствовать<br> вашу будущую машину</p>
+                    <button class="button-item">Записаться на тест-драйв</button>
+                </div>
+                <div class="item">
+                    <img class="img-item" src="./img/repairing-service 1.png" alt="">
+                    <h2 class="header-item">СЕРВИСНЫЙ ЦЕНТР</h2>
+                    <p class="par-item">Оказываем тех-обслуживание<br> вашего автомобиля Peugeot</p>
+                    <button class="button-item">Записаться на сервис</button>
+                </div>
+                <div class="item">
+                    <img class="img-item" src="./img/disc-brake 1.png" alt="">
+                    <h2 class="header-item">ЗАПАСНЫЕ ЧАСТИ</h2>
+                    <p class="par-item">Закажите необходимые детали<br> для вашего автомобиля Peugeot</p>
+                    <button class="button-item">Сделать заказ</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="section6">
+        <div class="wrapper">
+            <p style="text-align:center;color:grey;margin:70px;position:relative;top:20px;">Наш блог</p>
+            <h2 style="text-align:center;margin:40px;">Последние новости</h2>
+            <div id="grid-container">
+                <div class="grid-item grid-item1">
+                    <img style="width:100%;" src="./img/Rectangle 26.png" alt="">
+                    <h3>PEUGEOT ОБНОВИЛ ЗАДНИЕ ФАРЫ 408</h3>
+                    <p style="color:grey;">
+                        Привлекательный внешний вид, бросающийся в глаза с первого взгляда. Постоянно обновляемый опыт вождения. 
+                        Год за годом модельный ряд PEUGEOT покоряет сердцо клиентов с элегантностью интерьера и красотой экстерьера.
+                    </p>
+                    <div style="display:flex;align-items:center;gap:5px;">
+                        <img src="./img/svgexport-1 (7) 1.png" alt=""><span style="color:blue">24.07.2023</span>
+                    </div>
+                </div>
+                <div class="grid-item grid-item2">
+                    <img style="width:100%;" src="./img/Rectangle 26 (1).png" alt="">
+                    <h3>КОМАНДА PEUGEOT ВЫИГРАЛА ГОНКУ В ЛЕ-МАНЕ 2024 ГОДА</h3>
+                    <p style="color:grey;">
+                        Привлекательный внешний вид, бросающийся в глаза с первого взгляда. Постоянно обновляемый опыт вождения. 
+                        Год за годом модельный ряд PEUGEOT покоряет сердцо клиентов с элегантностью интерьера и красотой экстерьера.
+                    </p>
+                    <div style="display:flex;align-items:center;gap:5px;">
+                        <img src="./img/svgexport-1 (7) 1.png" alt=""><span style="color:blue">24.07.2023</span>
+                    </div>
+                </div>
+                <div class="grid-item grid-item3">
+                    <img style="width:100%;" src="./img/Rectangle 26 (2).png" alt="">
+                    <h3>PEUGEOT ПРЕДСТАВИЛА СПОРТИВНУЮ ВЕРСИЮ НОВОЙ 508</h3>
+                    <p style="color:grey;">
+                        Привлекательный внешний вид, бросающийся в глаза с первого взгляда. Постоянно обновляемый опыт вождения. 
+                        Год за годом модельный ряд PEUGEOT покоряет сердцо клиентов с элегантностью интерьера и красотой экстерьера.
+                    </p>
+                    <div style="display:flex;align-items:center;gap:5px;">
+                        <img src="./img/svgexport-1 (7) 1.png" alt=""><span style="color:blue">24.07.2023</span>
+                    </div>
+                </div>
+            </div>
+
+            <button id="cm-new">
+                Смотреть все новости
+            </button>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="wrapper">
+        <div id="footer-top">
+            <a href="#" class="inf"><img src="./img/headphones-thin 1 (1).png" alt=""><span>Связаться с нами</span></a>
+            <a href="#" class="inf"><img src="./img/marker (2) 1 (1).png" alt=""><span>Найти дилера</span></a>
+        </div>
+        <div id="footer-middle">
+            <div class="item-grid item-grid1">
+                <h3 class="header-footer">Навигация</h3>
+                <a class="link-footer" href="#">Главная</a>
+                <a class="link-footer" href="#">О компании</a>
+                <a class="link-footer" href="#">Новостной блог</a>
+                <a class="link-footer" href="#">Модельный ряд</a>
+                <a class="link-footer" href="#">Связаться с нами</a>
+                <a class="link-footer" href="#">Публичная оферта</a>
+                <a class="link-footer" href="#">Политика<br> конфиденциальности</a>
+            </div>
+
+            <div class="item-grid item-grid2">
+                <h3 class="header-footer">Модельный ряд</h3>
+                <a class="link-footer" href="#">Peugeot 2008</a>
+                <a class="link-footer" href="#">Peugeot 408</a>
+                <a class="link-footer" href="#">Peugeot 508</a>
+                <a class="link-footer" href="#">Peugeot Boxer</a>
+                <a class="link-footer" href="#">Peugeot Expert</a>
+                <a class="link-footer" href="#">Peugeot Partner</a>
+                <a class="link-footer" href="#">Peugeot Traveller</a>
+                <a class="link-footer" href="#">Peugeot Rifter</a>
+            </div>
+
+            <div class="item-grid item-grid3">
+                <h3 class="header-footer">Наши услуги</h3>
+                <a class="link-footer" href="#">Записаться на тест-драйв</a>
+                <a class="link-footer" href="#">Сервисный центр</a>
+                <a class="link-footer" href="#">Запасные части</a>
+                <a class="link-footer" href="#">Шоурум</a>
+            </div>
+
+
+            <div class="item-grid item-grid4">
+                <h3 class="header-footer">Контакты</h3>
+                <div class="link-footer">
+                    <h5 class="header5">Горячая линия</h5>
+                    <a class="link-footer" href="#">+998 71 777-77-70</a>
+                </div>
+                <div class="link-footer">
+                    <h5 class="header5">Электронная почта</h5>
+                    <a class="link-footer" href="#">hello@peugeot.uz</a>
+                </div>
+                <div class="link-footer">
+                    <h5 class="header5">Адрес</h5>
+                    <a class="link-footer" href="#">Nurafshon 54, Tashkent</a>
+                </div>
+            </div>
+        </div>
+
+        <div id="footer-bottom">
+            <div>
+                <div id="parent-sots-seti">
+                    <a class="sots-seti sots-seti1" href="#"><img class="img-footer" src="./img/Instagram_white 1.png" alt=""></a>
+                    <a class="sots-seti sots-seti2" href="#"><img class="img-footer" src="./img/Facebook_white 1.png" alt=""></a>
+                    <a class="sots-seti sots-seti3" href="#"><img class="img-footer" src="./img/x-social-media-white-round-icon 1.png" alt=""></a>
+                    <a class="sots-seti sots-seti4"  href="#"><img class="img-footer" src="./img/Youtube_white 1.png" alt=""></a>
+                </div>
+                <p id="par-bottom">ООО «Sarda Auto PGCA»</p>
+            </div>
+            <img style="width:100px;" src="./img/Group (1).png" alt="">
+            <span>Тестовое задание</span>
+        </div>
+    </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<script src="./script.js"></script>
+</body>
+</html>
